@@ -1,0 +1,294 @@
+[2025-10-03T08:10:59+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 364 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+[2025-10-03T08:45:49+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 137 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+[2025-10-03T08:58:21+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 151 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+8:58:23 AM [vite] ✨ new dependencies optimized: @radix-ui/react-checkbox
+8:58:23 AM [vite] ✨ optimized dependencies changed. reloading
+[2025-10-03T09:05:47+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 203 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+[2025-10-03T09:09:14+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 158 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+9:09:16 AM [vite] http proxy error: /api/bookings/user/68df4427fc46c9343b9c9937
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:09:16 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:09:17 AM [vite] http proxy error: /api/bookings/user/68df4427fc46c9343b9c9937
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:09:17 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T09:27:41+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 187 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+[2025-10-03T09:33:01+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 171 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+9:33:03 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:33:03 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:33:03 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T09:33:47+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 145 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+9:33:50 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:33:50 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+9:33:50 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T09:56:26+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 195 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+[2025-10-03T10:03:06+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 152 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+10:03:08 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:03:08 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:03:08 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:03:10 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:03:10 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:03:10 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T10:06:16+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 160 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+10:06:18 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T10:17:14+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 224 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+10:17:16 AM [vite] http proxy error: /api/tours/68df5307ddad3148f160975b
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T10:40:50+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 210 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+10:40:52 AM [vite] http proxy error: /api/tours/68df5307ddad3148f160975b
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:40:53 AM [vite] http proxy error: /api/tours/68df5307ddad3148f160975b
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T10:42:28+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 138 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+10:42:30 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:42:30 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:42:30 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:42:31 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:42:31 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+10:42:31 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T11:06:55+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 191 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.29.86:5173/
+  ➜  Network: http://172.16.0.2:5173/
+11:06:57 AM [vite] http proxy error: /api/tours?page=0&size=200
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+11:06:57 AM [vite] http proxy error: /api/bookings
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+11:06:57 AM [vite] http proxy error: /api/users
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+[2025-10-03T13:10:00+05:30] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+
+  VITE v5.4.20  ready in 1275 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.30.8.234:5173/
+  ➜  Network: http://172.16.0.2:5173/

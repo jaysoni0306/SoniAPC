@@ -1,0 +1,28 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: tourism-core-service
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/journeo}
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+  main:
+    allow-bean-definition-overriding: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+jwt:
+  secret: ${JOURNEO_JWT_SECRET:journeo-default-jwt-secret-key-32b}
+  expiration-minutes: ${JOURNEO_JWT_EXP_MINUTES:90}
+
+clients:
+  itinerary-service:
+    url: ${ITINERARY_SERVICE_URL:http://localhost:8082}

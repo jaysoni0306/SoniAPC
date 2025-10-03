@@ -1,0 +1,38 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: tourism-core-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/auth/**,/api/tours/**,/api/packages/**,/api/bookings/**,/api/users/**
+        - id: itinerary-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/itineraries/**
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOrigins: "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - PATCH
+              - OPTIONS
+            allowedHeaders:
+              - Authorization
+              - Content-Type
+              - Cache-Control
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
