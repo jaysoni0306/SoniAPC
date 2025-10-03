@@ -5,6 +5,16 @@ PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOG_DIR="$PROJECT_ROOT/.journeo-logs"
 mkdir -p "$LOG_DIR"
 
+ENV_FILE="$PROJECT_ROOT/.env"
+if [[ -f "$ENV_FILE" ]]; then
+  # Export variables defined in .env so all child services pick them up
+  set -a
+  source "$ENV_FILE"
+  set +a
+else
+  echo "Warning: $ENV_FILE not found. Services expect MONGODB_URI to be set." >&2
+fi
+
 command -v mvn >/dev/null 2>&1 || {
   echo "mvn (Maven) is required on your PATH" >&2
   exit 1

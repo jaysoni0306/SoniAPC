@@ -16,7 +16,7 @@ Journeo is an AI-powered tourism management platform composed of Spring Boot mic
 - Java 17+
 - Maven 3.9+
 - Node.js 18+
-- MongoDB 6+
+- MongoDB Atlas cluster (or compatible MongoDB deployment reachable over SRV/connection string)
 
 ### Backend
 
@@ -32,9 +32,13 @@ mvn -f Journeo/backend/itinerary-service spring-boot:run
 mvn -f Journeo/backend/api-gateway spring-boot:run
 ```
 
+> **Note:** Ensure `MONGODB_URI` is exported in your shell (for example by sourcing `.env`) before launching any Spring Boot service.
+
+Copy `.env.example` to `.env` in the repository root and provide the required secrets. The helper script `scripts/start-services.sh` will automatically export values from `.env` before launching services; when starting a service manually, export the same variables in your shell first.
+
 Environment variables:
 
-- `MONGODB_URI` – Connection string (default `mongodb://localhost:27017/journeo`).
+- `MONGODB_URI` – **Required.** MongoDB Atlas connection string, e.g. `mongodb+srv://<user>:<password>@<cluster-host>/journeo?retryWrites=true&w=majority`.
 - `JOURNEO_JWT_SECRET` – Base64/ASCII secret for JWT signing (default placeholder).
 - `ITINERARY_SERVICE_URL` – Base URL for itinerary service (default `http://localhost:8082`).
 

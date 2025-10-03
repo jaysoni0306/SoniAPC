@@ -292,3 +292,83 @@ AggregateError [ECONNREFUSED]:
   ➜  Local:   http://localhost:5173/
   ➜  Network: http://10.30.8.234:5173/
   ➜  Network: http://172.16.0.2:5173/
+[2025-10-03T07:45:20+00:00] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+'\\wsl.localhost\Ubuntu\home\jay\Documents\Journeo\frontend'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+'vite' is not recognized as an internal or external command,
+operable program or batch file.
+[2025-10-03T08:33:24+00:00] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+'\\wsl.localhost\Ubuntu\home\jay\Documents\Journeo\frontend'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.20[39m  [2mready in [0m[1m1998[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.30.5.202:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.112.1:[1m5175[22m/[39m
+[2025-10-03T08:35:40+00:00] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+'\\wsl.localhost\Ubuntu\home\jay\Documents\Journeo\frontend'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+Port 5175 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.20[39m  [2mready in [0m[1m2105[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5176[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.30.5.202:[1m5176[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.112.1:[1m5176[22m/[39m
+[2025-10-03T08:38:26+00:00] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+'\\wsl.localhost\Ubuntu\home\jay\Documents\Journeo\frontend'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+Port 5175 is in use, trying another one...
+Port 5176 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.20[39m  [2mready in [0m[1m2410[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5177[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.30.5.202:[1m5177[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.112.1:[1m5177[22m/[39m
+[2025-10-03T08:43:16+00:00] Starting frontend with 'npm run dev -- --host'
+
+> journeo-frontend@0.0.1 dev
+> vite --host
+
+'\\wsl.localhost\Ubuntu\home\jay\Documents\Journeo\frontend'
+CMD.EXE was started with the above path as the current directory.
+UNC paths are not supported.  Defaulting to Windows directory.
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+Port 5175 is in use, trying another one...
+Port 5176 is in use, trying another one...
+Port 5177 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.20[39m  [2mready in [0m[1m2343[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5178[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.30.5.202:[1m5178[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.20.112.1:[1m5178[22m/[39m
